@@ -51,7 +51,6 @@ sLang code consists of various geographic entities such as lines, curves, circle
            line((40.7128, -74.0060), (34.0522, -118.2437))
         }
     }
-    
     ```
 
 - **Bend**: Represents a series of connected points that form a curved line, given two points and an angle.
@@ -61,7 +60,24 @@ sLang code consists of various geographic entities such as lines, curves, circle
            bend((40.7128, -74.0060), (34.0522, -118.2437), 90)
         }
     }
-    
+    ```
+
+- **Box**: Represents a series of connected points that form a rectangle, given two points.
+    ```slang
+    city "City name" {
+        road "Road name" {
+           box((40.7128, -74.0060), (34.0522, -118.2437))
+        }
+    }
+    ```
+
+- **Rect**: Represents a series of connected points that form a polygon, given four points.
+    ```slang
+    city "City name" {
+        road "Road name" {
+           rect((40.7128, -74.0060), (41.7128, -74.0060), (41.7128, -72.0060), (40.7128, -72.0060))
+        }
+    }
     ```
 
 - **Circle**: Represents a series of connected points that form a curved line, given two points and an angle.
@@ -71,7 +87,6 @@ sLang code consists of various geographic entities such as lines, curves, circle
            bend((40.7128, -74.0060), (34.0522, -118.2437), 90)
         }
     }
-    
     ```
 
 ## Examples
