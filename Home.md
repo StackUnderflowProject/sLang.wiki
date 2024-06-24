@@ -1,10 +1,8 @@
-# sLang Wiki
-
-## Overview
+# Overview
 
 sLang is a domain-specific language (DSL) designed to facilitate the conversion of code into GeoJSON format. This GeoJSON can then be displayed on various mapping platforms. The purpose of sLang is to provide an intuitive and efficient way to represent geographic data programmatically.
 
-## Table of Contents
+# Table of Contents
 
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
@@ -15,20 +13,20 @@ sLang is a domain-specific language (DSL) designed to facilitate the conversion 
 - [Contributing](#contributing)
 - [License](#license)
 
-## Introduction
+# Introduction
 
 sLang is designed to make geographic data representation easier and more accessible. By writing code in sLang, users can create complex geographic shapes and features, which can then be converted into GeoJSON, a widely-used format for encoding a variety of geographic data structures.
 
-## Getting Started
+# Getting Started
 
 To begin using sLang, you'll need to set up your environment and familiarize yourself with the basic syntax and structure of the language.
 
-### Prerequisites
+## Prerequisites
 
 - Install the sLang Kotlin parser (link to installation guide)
 - Basic understanding of geographic data and GeoJSON format
 
-## Contributing
+# Contributing
 
 We welcome contributions to sLang! Whether you want to add new features, fix bugs, or improve documentation, your help is appreciated.
 
@@ -41,6 +39,6 @@ We welcome contributions to sLang! Whether you want to add new features, fix bug
 5. Push to the branch (`git push origin feature-branch`)
 6. Create a new Pull Request
 
-## License
+# License
 
 sLang is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
