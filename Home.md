@@ -29,45 +29,7 @@ To begin using sLang, you'll need to set up your environment and familiarize you
 - Install the sLang Kotlin parser (link to installation guide)
 - Basic understanding of geographic data and GeoJSON format
 
-## Syntax Guide
 
-### Basic Structure
-
-sLang code consists of various geographic entities such as points, lines, and polygons. Here is a basic example of each:
-
-- **Point**: Represents a single geographic coordinate.
-    ```slang
-    Point(40.7128, -74.0060)
-    ```
-
-- **Line**: Represents a series of connected points.
-    ```slang
-    Line((40.7128, -74.0060), (34.0522, -118.2437))
-    ```
-
-- **Polygon**: Represents a closed shape defined by a series of points.
-    ```slang
-    Polygon((40.7128, -74.0060), (34.0522, -118.2437), (41.8781, -87.6298))
-    ```
-
-## Examples
-
-Here are some examples to illustrate how to write sLang code:
-
-- **Defining a Point**
-    ```slang
-    Point(40.7128, -74.0060)
-    ```
-
-- **Defining a Line**
-    ```slang
-    Line((40.7128, -74.0060), (34.0522, -118.2437))
-    ```
-
-- **Defining a Polygon**
-    ```slang
-    Polygon((40.7128, -74.0060), (34.0522, -118.2437), (41.8781, -87.6298), (40.7128, -74.0060))
-    ```
 
 ## Converting to GeoJSON
 
