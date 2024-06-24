@@ -9,8 +9,7 @@ sLang is a domain-specific language (DSL) designed to facilitate the conversion 
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
 - [Installation](https://github.com/StackUnderflowProject/sLang/wiki/Instalation)
-- [Syntax Guide](#syntax-guide)
-- [Examples](#examples)
+- [Syntax Guide](https://github.com/StackUnderflowProject/sLang/wiki/Syntax-Guide)
 - [Converting to GeoJSON](#converting-to-geojson)
 - [Displaying on a Map](#displaying-on-a-map)
 - [Contributing](#contributing)
@@ -28,20 +27,6 @@ To begin using sLang, you'll need to set up your environment and familiarize you
 
 - Install the sLang Kotlin parser (link to installation guide)
 - Basic understanding of geographic data and GeoJSON format
-
-
-
-## Converting to GeoJSON
-
-Once you have written your sLang code, you can convert it to GeoJSON using the sLang Kotlin parser. Here's how:
-
-1. Save your sLang code to a file, e.g., `map.txt`.
-2. Run the sLang Kotlin parser:
-    ```sh
-    java -jar slang-parser.jar map.txt map.json
-    ```
-
-This command will convert your sLang code into a JSON file named `map.json`.
 
 ## Displaying on a Map
 
