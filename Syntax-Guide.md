@@ -89,21 +89,21 @@ sLang code consists of various geographic entities such as lines, curves, circle
     }
     ```
 
-## Examples
-
-Here are some examples to illustrate how to write sLang code:
-
-- **Defining a Point**
+- **Defining a variable**: Variables can contain a real number value
     ```slang
-    Point(40.7128, -74.0060)
+    var x = 3.14
     ```
 
-- **Defining a Line**
+- **For loop**: Loops are a useful tool in any language
     ```slang
-    Line((40.7128, -74.0060), (34.0522, -118.2437))
+    for (var i = 0, 10) { }
     ```
 
-- **Defining a Polygon**
+- **If**: Conditionals compare two real number values and return a true-false value
     ```slang
-    Polygon((40.7128, -74.0060), (34.0522, -118.2437), (41.8781, -87.6298), (40.7128, -74.0060))
+    if (x > 2) { 
+        // do something
+    } else {
+        // do something else
+    }
     ```
