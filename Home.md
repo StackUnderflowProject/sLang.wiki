@@ -11,7 +11,6 @@ sLang is a domain-specific language (DSL) designed to facilitate the conversion 
 - [Converting to GeoJSON](https://github.com/StackUnderflowProject/sLang/wiki/Converting-to-GeoJSON)
 - [Displaying on a Map](https://github.com/StackUnderflowProject/sLang/wiki/Displaying-on-a-Map)
 - [Contributing](#contributing)
-- [License](#license)
 
 # Introduction
 
