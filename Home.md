@@ -28,23 +28,6 @@ To begin using sLang, you'll need to set up your environment and familiarize you
 - Install the sLang Kotlin parser (link to installation guide)
 - Basic understanding of geographic data and GeoJSON format
 
-### Installation
-
-Follow these steps to install the sLang Kotlin parser:
-
-1. Clone the repository:
-    ```sh
-    git clone https://github.com/yourusername/slang.git
-    ```
-2. Navigate to the project directory:
-    ```sh
-    cd slang
-    ```
-3. Build the Kotlin parser:
-    ```sh
-    ./gradlew build
-    ```
-
 ## Syntax Guide
 
 ### Basic Structure
