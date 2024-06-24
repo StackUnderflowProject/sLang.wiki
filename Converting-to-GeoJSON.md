@@ -2,6 +2,7 @@ Once you have written your sLang code, you can convert it to GeoJSON using the s
 
 1. Save your sLang code to a file, e.g., `map.txt`.
 2. Run the sLang Kotlin parser:
+
     ```sh
     java -jar slang-parser.jar map.txt map.json
     ```
