@@ -25,12 +25,12 @@ To begin using sLang, you'll need to set up your environment and familiarize you
 
 ### Prerequisites
 
-- Install the sLang compiler (link to installation guide)
+- Install the sLang Kotlin parser (link to installation guide)
 - Basic understanding of geographic data and GeoJSON format
 
 ### Installation
 
-Follow these steps to install the sLang compiler:
+Follow these steps to install the sLang Kotlin parser:
 
 1. Clone the repository:
     ```sh
@@ -40,9 +40,9 @@ Follow these steps to install the sLang compiler:
     ```sh
     cd slang
     ```
-3. Install dependencies:
+3. Build the Kotlin parser:
     ```sh
-    npm install
+    ./gradlew build
     ```
 
 ## Syntax Guide
@@ -87,15 +87,15 @@ Here are some examples to illustrate how to write sLang code:
 
 ## Converting to GeoJSON
 
-Once you have written your sLang code, you can convert it to GeoJSON using the sLang compiler. Here's how:
+Once you have written your sLang code, you can convert it to GeoJSON using the sLang Kotlin parser. Here's how:
 
-1. Save your sLang code to a file, e.g., `map.slang`.
-2. Run the sLang compiler:
+1. Save your sLang code to a file, e.g., `map.txt`.
+2. Run the sLang Kotlin parser:
     ```sh
-    slangc map.slang -o map.geojson
+    java -jar slang-parser.jar map.txt map.json
     ```
 
-This command will convert your sLang code into a GeoJSON file named `map.geojson`.
+This command will convert your sLang code into a JSON file named `map.json`.
 
 ## Displaying on a Map
 
@@ -117,7 +117,7 @@ To display your GeoJSON data on a map, you can use various mapping libraries suc
             attribution: '© OpenStreetMap contributors'
         }).addTo(map);
 
-        fetch('map.geojson')
+        fetch('map.json')
             .then(response => response.json())
             .then(data => {
                 L.geoJSON(data).addTo(map);
