@@ -8,7 +8,7 @@ sLang is a domain-specific language (DSL) designed to facilitate the conversion 
 - [Getting Started](#getting-started)
 - [Installation](https://github.com/StackUnderflowProject/sLang/wiki/Instalation)
 - [Syntax Guide](https://github.com/StackUnderflowProject/sLang/wiki/Syntax-Guide)
-- [Converting to GeoJSON](#converting-to-geojson)
+- [Converting to GeoJSON](https://github.com/StackUnderflowProject/sLang/wiki/Converting-to-GeoJSON)
 - [Displaying on a Map](https://github.com/StackUnderflowProject/sLang/wiki/Displaying-on-a-Map)
 - [Contributing](#contributing)
 - [License](#license)
