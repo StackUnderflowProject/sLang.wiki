@@ -107,3 +107,126 @@ sLang code consists of various geographic entities such as lines, curves, circle
         // do something else
     }
     ```
+
+# Example
+
+Below is an example of a all the structures and commands being used.
+
+```sLang
+city "Maribor" {
+    stadium "Ljudski vrt" "Maribor" 11671 {
+        rect((46.562276, 15.639868),
+            (46.56318, 15.64029),
+            (46.56298, 15.64114),
+            (46.56207, 15.64076))
+    }
+    arena "Sportna Dvorana Lukna" "Atletski klub" {
+        rect((46.56259, 15.63880),
+        (46.562475, 15.639344),
+        (46.563156, 15.639683),
+        (46.563234, 15.639119))
+    }
+    road "Path" {
+        var x1 = 46.558888
+        var y1 = 15.6380435
+        circle((x1, y1), 2)
+
+        var x2 = 46.5591576
+        var y2 = 15.6379105
+        var angle = 120
+        bend((x1, y1),(x2, y2), angle)
+
+        var x3 = 46.561022
+        var y3 = 15.6385397
+        line((x2, y2),(x3, y3))
+
+        var x4 = 46.561907
+        var y4 = 15.6388807
+        line((x3, y3), (x4, y4))
+
+        var walk = 0
+        if(walk) {
+            var x5 = 46.562343
+            var y5 = 15.639069
+            line((x4, y4), (x5, y5))
+
+            var x6 = 46.562013
+            var y6 = 15.639711
+            bend((x5, y5), (x6, y6), 110)
+
+            circle((x6, y6), 2)
+        } else {
+            var x5 = 46.561124
+            var y5 = 15.6423487
+            line((x4, y4), (x5, y5))
+
+            var x6 = 46.5630426
+            var y6 = 15.6431915
+            line((x5, y5), (x6, y6))
+
+            var x7 = 46.563336
+            var y7 = 15.642152
+            line((x6, y6), (x7, y7))
+
+            var x8 = 46.56319
+            var y8 = 15.64198
+            bend((x7, y7), (x8, y8), 90)
+
+            circle((x8, y8), 2)
+        }
+    }
+    building "Naselje" {
+        var a = 46.561188
+        var b = 15.6388432
+        for(var j = 0, 1) {
+            for(var i = 0, 4) {
+                box(
+                (a - i * 0.0001 + j * 0.00025, b + i * 0.0005 + j * 0.0002),
+                (a + 0.0002 - i * 0.0001 + j * 0.00025, b + 0.0003 + i * 0.0005 + j * 0.0002))
+            }
+        }
+    }
+}
+```
+
+And snippet of the generated GeoJSON output
+```json
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ljudski vrt",
+        "club": "Maribor",
+        "capacity": 11671
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.639868,
+              46.562276
+            ],
+            [
+              15.64029,
+              46.56318
+            ],
+            [
+              15.64114,
+              46.56298
+            ],
+            [
+              15.64076,
+              46.56207
+            ],
+            [
+              15.639868,
+              46.562276
+            ]
+          ]
+        ]
+      }
+    }, ...
+```
