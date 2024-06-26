@@ -6,7 +6,7 @@ sLang is a domain-specific language (DSL) designed to facilitate the conversion 
 
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
-- [Installation](https://github.com/StackUnderflowProject/sLang/wiki/Instalation)
+- [Installation](https://github.com/StackUnderflowProject/sLang/wiki/Installation)
 - [Syntax Guide](https://github.com/StackUnderflowProject/sLang/wiki/Syntax-Guide)
 - [Converting to GeoJSON](https://github.com/StackUnderflowProject/sLang/wiki/Converting-to-GeoJSON)
 - [Displaying on a Map](https://github.com/StackUnderflowProject/sLang/wiki/Displaying-on-a-Map)
@@ -22,7 +22,7 @@ To begin using sLang, you'll need to set up your environment and familiarize you
 
 ## Prerequisites
 
-- Install the sLang Kotlin parser ([installation](https://github.com/StackUnderflowProject/sLang/wiki/Instalation))
+- Install the sLang Kotlin parser ([installation](https://github.com/StackUnderflowProject/sLang/wiki/Installation))
 - Basic understanding of geographic data and GeoJSON format
 
 # Contributing
