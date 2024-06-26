@@ -230,3 +230,8 @@ And snippet of the generated GeoJSON output
       }
     }, ...
 ```
+
+Here is the output visualized on [geojson.io](https://geojson.io/)
+
+![image](https://github.com/StackUnderflowProject/sLang/assets/67025603/978b2370-a2d0-4cff-b43b-d5268efecb90)
+
