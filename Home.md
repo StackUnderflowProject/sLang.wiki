@@ -22,7 +22,7 @@ To begin using sLang, you'll need to set up your environment and familiarize you
 
 ## Prerequisites
 
-- Install the sLang Kotlin parser (link to installation guide)
+- Install the sLang Kotlin parser ([installation](https://github.com/StackUnderflowProject/sLang/wiki/Instalation))
 - Basic understanding of geographic data and GeoJSON format
 
 # Contributing
